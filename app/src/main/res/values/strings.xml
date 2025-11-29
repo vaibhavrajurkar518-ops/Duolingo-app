@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">DUOLINGO 2</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_my_location">MyLocationActivity</string>
+    <string name="token">Token</string>
+    <string name="course_image_desc">Course image</string>
+    <string name="course_image">Course Image</string>
+
+    <!-- res/values/strings.xml -->
+    <string name="default_web_client_id">YOUR_CLIENT_ID_FROM_GOOGLE_SERVICES_JSON</string>
+
+
+</resources>

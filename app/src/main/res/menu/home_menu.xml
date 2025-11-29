@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menuMyProfile"
+        android:title="My Profile"
+        app:showAsAction="always"
+        android:icon="@drawable/profile" />
+
+    <item
+        android:id="@+id/menuSettings"
+        android:title="Settings"
+        app:showAsAction="never" />
+
+
+
+    <item
+        android:id="@+id/menuContactUs"
+        android:title="Contact Us"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuScanner"
+        android:title="Scanner"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuAboutUs"
+        android:title="About Us"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuLogout"
+        android:title="Logout"
+        app:showAsAction="always"
+        android:icon="@drawable/logout" />
+
+    <!-- NEW THEME SWITCH ITEM (replacing Location) -->
+    <item
+        android:id="@+id/menuThemeSwitch"
+        android:title="Dark/Light Theme"
+        android:icon="@drawable/ic_baseline_light_mode_24"
+        app:showAsAction="always" />
+
+</menu>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".Fragment.EducationFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/searchViewCourses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:queryHint="Search courses"
+            android:iconifiedByDefault="false"
+            android:background="@drawable/rounded_search"
+            android:layout_marginBottom="12dp" />
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:id="@+id/isEducationImageSlider"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_margin="8dp"
+            android:background="@drawable/rounded_slider"
+            app:iss_auto_cycle="true"
+            app:iss_period="2000"
+            app:iss_text_align="CENTER"
+            app:iss_text_color="#009EFF"
+            app:iss_selected_dot="@drawable/default_selected_dot"
+            app:iss_unselected_dot="@drawable/default_unselected_dot" />
+
+        <GridLayout
+            android:id="@+id/glEducationcourses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:useDefaultMargins="true"
+            android:alignmentMode="alignMargins"
+            android:padding="8dp" />
+
+    </LinearLayout>
+</ScrollView>

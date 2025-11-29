@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragment.EntertainmentFragment"
+    android:orientation="vertical"
+    android:layout_margin="16sp"
+    android:gravity="center"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Now Plying....."
+            android:textColor="#0045FF"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:fontFamily="serif" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvEntertainmentSongName"
+            android:text="Song Name"
+            android:textColor="#AA00FF"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:textSize="25sp"
+            android:layout_marginLeft="8sp" />
+
+
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:id="@+id/ivEntertainmentSongCoverPage"
+        android:src="@drawable/coverpageone"
+        android:layout_marginTop="20sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:gravity="center"
+        android:layout_marginTop="16sp"
+
+        >
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.50"
+            android:id="@+id/tvEntertainmentSongCurrentTime"
+            android:text="Start Time"
+            android:textSize="11sp"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+
+        <SeekBar
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:id="@+id/sbEntertainmentSongProgress"
+            android:thumbTint="#AA00FF"
+            android:progressTint="#AA00FF" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.50"
+            android:id="@+id/tvEntertainmentSongTotalTime"
+            android:text="Total time"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif"
+            android:textColor="#000000" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="5"
+        android:gravity="center"
+        android:layout_marginTop="16sp">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:id="@+id/ivEntertainmentPrevious"
+            android:src="@drawable/icon_previous"
+            app:tint="#AA00FF"/>
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:id="@+id/ivEntertainmentBackword"
+            android:src="@drawable/icon_backword"
+            app:tint="#AA00FF" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:id="@+id/ivEntertainmentPlayPause"
+            android:src="@drawable/icon_play"
+            app:tint="#AA00FF" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:id="@+id/ivEntertainmentForword"
+            android:src="@drawable/icon_forword"
+            app:tint="#AA00FF" />
+
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:id="@+id/ivEntertainmentNext"
+            android:src="@drawable/icon_next"
+            app:tint="#AA00FF"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:gravity="center"
+        android:layout_marginTop="25sp">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:id="@+id/ivEntertainmentVolume"
+            android:src="@drawable/icon_volume"
+            app:tint="#040303"/>
+
+        <SeekBar
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="2"
+            android:id="@+id/sbEntertainmentVolume"
+            android:thumbTint="#AA00FF"
+            android:progressTint="#AA00FF"/>
+
+
+
+
+    </LinearLayout>
+
+
+        
+
+</LinearLayout>

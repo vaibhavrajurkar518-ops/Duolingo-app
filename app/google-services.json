@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "779556474129",
+    "project_id": "duolingo-2-44939",
+    "storage_bucket": "duolingo-2-44939.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:779556474129:android:f009a7e96fbb4aad9010b0",
+        "android_client_info": {
+          "package_name": "com.cscorner.duolingo2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "779556474129-njc52sdsjqfbt59u6kmma76lh6o2o5ur.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cscorner.duolingo2",
+            "certificate_hash": "222917e677c1e458b0f785689b034b3493b28bdd"
+          }
+        },
+        {
+          "client_id": "779556474129-v7hln7fmou5fi2m7ltqqv7sk8kkulul2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyhL01sk5Xhhof9_QW2jczQ7vqF2DkZVI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "779556474129-v7hln7fmou5fi2m7ltqqv7sk8kkulul2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

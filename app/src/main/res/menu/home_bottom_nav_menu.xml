@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/homebottomnavEducation"
+        android:title="Home"
+        app:showAsAction="never"
+        android:icon="@drawable/home"/>
+
+    <item
+        android:id="@+id/homebottomnavMycource"
+        android:title="Courses"
+        app:showAsAction="never"
+        android:icon="@drawable/buy_icon" />
+
+    <item
+        android:id="@+id/homebottomnaventertainment"
+        android:title="Entertainment"
+        app:showAsAction="never"
+        android:icon="@drawable/entertainment_fregment"/>
+
+
+
+    <item
+        android:id="@+id/homebottomnavmaterial"
+        android:title="Scan Text"
+        app:showAsAction="never"
+        android:icon="@drawable/ic_text_recognition"/>
+
+
+</menu>

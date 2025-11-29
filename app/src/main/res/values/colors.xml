@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#808080</color>
+
+    <!-- Material Base Colors -->
+    <color name="red_500">#F44336</color>
+    <color name="blue_500">#2196F3</color>
+    <color name="teal_700">#018786</color>
+    <color name="purple_500">#6200EE</color>
+
+    <!-- App Theme Colors -->
+    <color name="colorPrimary">#4CAF50</color>          <!-- Green -->
+    <color name="colorPrimaryLight">#81C784</color>     <!-- Light Green -->
+    <color name="colorPrimaryDark">#388E3C</color>      <!-- Dark Green -->
+    <color name="colorAccent">#FF9800</color>           <!-- Orange -->
+
+    <!-- Backgrounds (Light) -->
+    <color name="backgroundLight">#F4F6F8</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="divider">#BDBDBD</color>
+
+    <!-- Text Colors (Light) -->
+    <color name="textPrimary">#212121</color>       <!-- Dark text -->
+    <color name="textSecondary">#757575</color>
+    <color name="textOnPrimary">#FFFFFF</color>     <!-- White on Primary -->
+    <color name="textOnAccent">#000000</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#C62828</color>
+    <color name="warning">#FF9800</color>
+    <color name="info">#1976D2</color>
+
+    <!-- Transparent / Overlays -->
+    <color name="overlayLight">#80FFFFFF</color>
+    <color name="overlayDark">#80000000</color>
+    <color name="rippleEffect">#1F000000</color>
+</resources>
